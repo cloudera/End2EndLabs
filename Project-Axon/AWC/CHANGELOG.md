@@ -1,4 +1,4 @@
-## [awc-la-1.0] - 2026-12-03
+## [awc-stable-la-1.0] - 2026-12-03
 
 Initial stable release of Project Axon on Cloudera Anywhere Cloud.
 
