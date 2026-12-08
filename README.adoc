@@ -3,9 +3,11 @@
 == Overview
 The `EndToEndLabs` folder provides comprehensive, real-world examples of how to integrate multiple Cloudera Data Services into unified workflows. These labs simulate real-world scenarios, showcasing data ingestion, transformation, analysis, and visualization.
 
-This folder currently contains one workshop **Alphavantage**.
+This repository currently contains two workshops: **Alphavantage** and **Project Axon**.
 
 == Alphavantage Workshop
+
+See the link:Alphavantage/README.adoc[Alphavantage workshop guide].
 
 === Description
 The Alphavantage workshop is an end-to-end data pipeline that demonstrates how to leverage Cloudera Data Platform (CDP) services to analyze financial market data. Using the Alphavantage API as a data source, this workshop walks you through the process of:
@@ -13,6 +15,14 @@ The Alphavantage workshop is an end-to-end data pipeline that demonstrates how t
 * Data ingestion and streaming with Cloudera Data Flow (CDF).
 * Processing the data with Cloudera Data Engineering (CDE).
 * Storing and querying the data using Cloudera Data Warehouse (CDW).
+
+== Project Axon Workshop
+
+Project Axon demonstrates end-to-end bank branch performance analytics, from data ingestion and processing to dashboards. Choose a deployment guide:
+
+* link:Project-Axon/On-prem/README.adoc[On-premises]
+* link:Project-Axon/On-cloud/README.adoc[On-Cloud]
+* link:Project-Axon/AWC/README.md[Cloudera Anywhere Cloud (AWC)]
 
 ---
 
